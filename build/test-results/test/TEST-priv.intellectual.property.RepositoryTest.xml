@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="priv.intellectual.property.RepositoryTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-04-17T00:39:33" hostname="DESKTOP-2LT8N84" time="1.496">
+  <properties/>
+  <testcase name="updateBizRecordRejectsMissingKey()" classname="priv.intellectual.property.RepositoryTest" time="1.438"/>
+  <testcase name="updateBizRecordOverwritesExistingValueAndReturnsTxId()" classname="priv.intellectual.property.RepositoryTest" time="0.013"/>
+  <testcase name="pingReturnsPong()" classname="priv.intellectual.property.RepositoryTest" time="0.002"/>
+  <testcase name="createBizRecordRejectsDuplicateKey()" classname="priv.intellectual.property.RepositoryTest" time="0.022"/>
+  <testcase name="getBizRecordRejectsMissingKey()" classname="priv.intellectual.property.RepositoryTest" time="0.005"/>
+  <testcase name="createBizRecordWritesOriginalKeyAndReturnsTxId()" classname="priv.intellectual.property.RepositoryTest" time="0.009"/>
+  <testcase name="getBizRecordReturnsOriginalJsonString()" classname="priv.intellectual.property.RepositoryTest" time="0.002"/>
+  <system-out><![CDATA[Biz record not found: course_create:1
+Biz record already exists: course_create:1 {"existing":true}
+Biz record not found: course_create:1
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
